@@ -1,0 +1,55 @@
+var/list/EscaladaL=new
+turf/Escalada
+	Enter(A)
+		if(ismob(A))
+			var/mob/B=A
+			if(B.client)
+				if(!(B.ckey in EscaladaL))
+					EscaladaL+=B.ckey
+					spawn(5)EscaladaL-=B.ckey
+					.=1
+		..()
+	Esca01
+		icon='Climb4.dmi'
+	Esca02
+		icon='Climb4.dmi'
+		icon_state="2"
+	Esca03
+		icon='Climb4.dmi'
+		icon_state="3"
+	Esca04
+		icon='Climb4.dmi'
+		icon_state="4"
+	Esca05
+		icon='Climb4.dmi'
+		icon_state="5"
+	Esca06
+		icon='Climb4.dmi'
+		icon_state="6"
+	Esca07
+		icon='Climb4.dmi'
+		icon_state="7"
+	Esca08
+		icon='Climb4.dmi'
+		icon_state="8"
+	Esca09
+		icon='Climb4.dmi'
+		icon_state="9"
+	Esca10
+		icon='Climb4.dmi'
+		icon_state="10"
+	Esca11
+		icon='Climb4.dmi'
+		icon_state="11"
+	Esca12
+		icon='Climb4.dmi'
+		icon_state="12"
+	Esca13
+		icon='Climb4.dmi'
+		icon_state="13"
+	Esca14
+		icon='Climb4.dmi'
+		icon_state="14"
+
+
+

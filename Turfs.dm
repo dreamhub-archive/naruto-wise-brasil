@@ -1,0 +1,132 @@
+turf
+	csum
+		icon='cs1.dmi'
+turf
+	cs2
+		icon='cs2.dmi'
+turf
+	cs3
+		icon='cs3.dmi'
+turf
+	cs4
+		icon='cs4.dmi'
+turf
+	cs6
+		icon='cs6.dmi'
+turf
+	police
+		icon='police.dmi'
+turf
+	police2
+		layer=95
+		icon='police2.dmi'
+turf
+	dirt
+		icon='Landscapes.dmi'
+		icon_state="dirt"
+		density=0
+	bridgeup
+		icon='Landscapes.dmi'
+		icon_state="bridgeup"
+		density=0
+turf/Flowers
+	Plant1
+		icon='Plants.dmi'
+		icon_state="1"
+	Plant2
+		icon='Plants.dmi'
+		icon_state="2"
+	Plant3
+		icon='Plants.dmi'
+		icon_state="3"
+	Plant4
+		icon='Plants.dmi'
+		icon_state="4"
+	Plant5
+		icon='Plants.dmi'
+		icon_state="5"
+turf/BanditCampStuff
+	Box9
+		icon='BanditCampStuff.dmi'
+		icon_state="Box9"
+		density=1
+	JarOpen
+		icon='BanditCampStuff.dmi'
+		icon_state="JarOpen"
+	TallJar
+		icon='BanditCampStuff.dmi'
+		icon_state="TallJar"
+	TallJarOpen
+		icon='BanditCampStuff.dmi'
+		icon_state="TallJarOpen"
+	Bottle1
+		icon='BanditCampStuff.dmi'
+		icon_state="Bottle1"
+	Bottle2
+		icon='BanditCampStuff.dmi'
+		icon_state="Bottle2"
+	Bottle3
+		icon='BanditCampStuff.dmi'
+		icon_state="Bottle3"
+	Bottle4
+		icon='BanditCampStuff.dmi'
+		icon_state="Bottle4"
+	Bottle5
+		icon='BanditCampStuff.dmi'
+		icon_state="Bottle5"
+	Ballchain1
+		icon='BanditCampStuff.dmi'
+		icon_state="Ballchain1"
+	Ballchain2
+		icon='BanditCampStuff.dmi'
+		icon_state="Ballchain2"
+	Ballchain3
+		icon='BanditCampStuff.dmi'
+		icon_state="Ballchain3"
+	Barrel
+		icon='BanditCampStuff.dmi'
+		icon_state="Barrel"
+	Flag
+		icon='BanditCampStuff.dmi'
+		icon_state="Flag"
+		layer=5
+turf/Buildings/ShopStuff
+	icon='Scenary.dmi'
+	ScrollsObj
+		icon_state="scrolls"
+		density=1
+	TunicObj
+		icon_state="Tunic"
+		density=1
+	Jar
+		icon_state="jar"
+		density=1
+	ShurikenThing
+		icon_state="Shuriken for sell"
+		density=1
+	KunaiThing
+		icon_state="kunai for sell"
+		density=1
+	BigShurikenThing
+		icon_state="big shuriken for sell 1"
+		density=1
+	BigShurikenThing2
+		icon_state="big shuriken for sell 2"
+		density=1
+	SwordShelf1
+		icon_state="swordshelf1"
+		density=1
+	SwordShelf2
+		icon_state="swordshelf2"
+		density=1
+	SwordShelf3
+		icon_state="swordshelf3"
+		layer=5
+	SwordShelf4
+		icon_state="swordshelf4"
+		layer=5
+	ArrowRacks1
+		icon_state="arrow racks 1"
+		density=1
+	ArrowRacks2
+		icon_state="arrow racks 2"

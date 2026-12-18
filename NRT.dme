@@ -1,0 +1,44 @@
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+// BEGIN_INCLUDE
+#include "01) Geral.dm"
+#include "02) Jutsus.dm"
+#include "02) Taijutsus.dm"
+#include "03) World.dm"
+#include "04) Save.dm"
+#include "05) Login1.dm"
+#include "05) Login2.dm"
+#include "06) Status.dm"
+#include "07) Admin.dm"
+#include "08) Party.dm"
+#include "09) Move.dm"
+#include "10) Obj1.dm"
+#include "11) Obj2.dm"
+#include "12) Loot1.dm"
+#include "13) Loot2.dm"
+#include "13) Loot3.dm"
+#include "14) Chat.dm"
+#include "16) Mobs1.dm"
+#include "17) Mobs2.dm"
+#include "18) Morte.dm"
+#include "19) Cross.dm"
+#include "20) AIs.dm"
+#include "21) Clones.dm"
+#include "CLIMB.dm"
+#include "hpbar.dm"
+#include "Suna.dm"
+#include "turfs suna.dm"
+#include "Turfs.dm"
+#include "Turfs5.dm"
+#include "turfshh.dm"
+#include "Turfsp.dm"
+#include "turfsr.dm"
+#include "Z.dm"
+#include "Int.dmf"
+#include "wor.dmm"
+// END_INCLUDE
