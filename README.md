@@ -20,7 +20,7 @@ It shares a hub entry with Pokewise, the same author's other preserved project, 
 | **Contents** | 34 source files · 1 map · 207 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-wise-brasil
+https://atomixentertainment.org/naruto-wise-brasil
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
